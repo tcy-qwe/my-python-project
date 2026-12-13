@@ -11,5 +11,5 @@ def test_multiply_positive():
     assert multiply(3, 4) == 12
 
 def test_multiply_zero():
-    # 故意把期望值写错，用于验证 GitHub Actions 能捕获测试失败
-    assert multiply(2, 0) == 1
+    # 使用 assert 验证 multiply(2, 0)的结果等于 0
+    assert multiply(2, 0) == 0
